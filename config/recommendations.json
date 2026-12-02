@@ -1,0 +1,378 @@
+{
+ "version": "1.0",
+ "actions": {
+  "AQ": [
+   {
+    "id": "aq1",
+    "quotient": "AQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "control"
+    ],
+    "title": "Separate what you can and cannot control",
+    "detail": "After a setback, write two lists: things in your control and things not in your control. Pick one action from the first list and do it today."
+   },
+   {
+    "id": "aq2",
+    "quotient": "AQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "endurance",
+     "resilience"
+    ],
+    "title": "Use small graded challenges",
+    "detail": "Each week choose one task slightly beyond your comfort zone. Finish it before making the next one harder."
+   },
+   {
+    "id": "aq3",
+    "quotient": "AQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "endurance"
+    ],
+    "title": "Turn a poor result into a plan",
+    "detail": "After a low mark, write what happened, what you learned and one thing you will do differently. Share the plan with a teacher or friend."
+   },
+   {
+    "id": "aq4",
+    "quotient": "AQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "coping"
+    ],
+    "title": "Build a healthy stress toolkit",
+    "detail": "List three healthy ways to cope (talking to someone, relaxation, a creative hobby) and use one of them before turning to avoidance."
+   },
+   {
+    "id": "aq5",
+    "quotient": "AQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "resilience"
+    ],
+    "title": "Keep a 'recovered from' log",
+    "detail": "Note one past difficulty you overcame and the strengths you used. Read it when things feel hard."
+   },
+   {
+    "id": "aq6",
+    "quotient": "AQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "control"
+    ],
+    "title": "Practise making decisions",
+    "detail": "Use a short pros-and-cons list and a deadline for small decisions. Review the outcome later to build trust in your own judgement."
+   }
+  ],
+  "EQ": [
+   {
+    "id": "eq1",
+    "quotient": "EQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "stress_regulation"
+    ],
+    "title": "Calm before you study",
+    "detail": "Spend five minutes on slow breathing or a short walk before study sessions or exams."
+   },
+   {
+    "id": "eq2",
+    "quotient": "EQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "stress_regulation"
+    ],
+    "title": "Plan to reduce stress build-up",
+    "detail": "Break big tasks into small steps, plan your week, and keep one evening free for rest."
+   },
+   {
+    "id": "eq3",
+    "quotient": "EQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "self_regard"
+    ],
+    "title": "Notice what you do well",
+    "detail": "Each day write two things you did well. Replace harsh self-talk with the advice you would give a friend."
+   },
+   {
+    "id": "eq4",
+    "quotient": "EQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "positive_affect"
+    ],
+    "title": "Schedule something enjoyable",
+    "detail": "Plan one enjoyable activity every day, such as music, sport or a hobby, and notice how you feel afterwards."
+   },
+   {
+    "id": "eq5",
+    "quotient": "EQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "emotional_expression"
+    ],
+    "title": "Share one feeling a week",
+    "detail": "Tell a trusted person, such as a parent, friend or counsellor, how you are feeling. Start with something small."
+   },
+   {
+    "id": "eq6",
+    "quotient": "EQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "authenticity"
+    ],
+    "title": "Find a place to be yourself",
+    "detail": "Pick one setting, such as a club or interest group, where you can share your real views calmly and practise doing so."
+   }
+  ],
+  "SQ": [
+   {
+    "id": "sq1",
+    "quotient": "SQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "participation"
+    ],
+    "title": "Speak up once a day",
+    "detail": "Ask or answer one question in class each day. Prepare your point beforehand to make it easier."
+   },
+   {
+    "id": "sq2",
+    "quotient": "SQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "sociability"
+    ],
+    "title": "Try group study",
+    "detail": "Join a group study session or small project once a week and take a clear role."
+   },
+   {
+    "id": "sq3",
+    "quotient": "SQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "peer_relations"
+    ],
+    "title": "Start one conversation a week",
+    "detail": "Talk to a classmate who shares an interest, then follow up the next time you meet."
+   },
+   {
+    "id": "sq4",
+    "quotient": "SQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "engagement"
+    ],
+    "title": "Join something regular",
+    "detail": "Join one club, sport or community activity and attend regularly for a month."
+   },
+   {
+    "id": "sq5",
+    "quotient": "SQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "support"
+    ],
+    "title": "Map your support people",
+    "detail": "List the people you can ask for help (friend, family member, teacher, counsellor) and reach out to one when you need support."
+   },
+   {
+    "id": "sq6",
+    "quotient": "SQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "family_relations"
+    ],
+    "title": "Handle disagreements calmly",
+    "detail": "When you disagree with parents, pause, say how you feel using 'I' statements, listen to their view, and agree on one next step."
+   },
+   {
+    "id": "sq7",
+    "quotient": "SQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "belonging"
+    ],
+    "title": "Take a small role",
+    "detail": "Volunteer for a small role in a class or club event so you contribute and feel part of the group."
+   }
+  ],
+  "IQ": [
+   {
+    "id": "iq1",
+    "quotient": "IQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "self_regulation"
+    ],
+    "title": "Start tasks with short focus blocks",
+    "detail": "Use 25-minute focus blocks with short breaks, and begin with just two minutes on tasks you tend to postpone."
+   },
+   {
+    "id": "iq2",
+    "quotient": "IQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "organisation"
+    ],
+    "title": "Use a planner or app",
+    "detail": "Write every deadline in one planner or app and review it each evening."
+   },
+   {
+    "id": "iq3",
+    "quotient": "IQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "study_effort"
+    ],
+    "title": "Set a daily study slot",
+    "detail": "Fix a regular study time with a specific target and increase it gradually. Consistency beats long, irregular sessions."
+   },
+   {
+    "id": "iq4",
+    "quotient": "IQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "learning_resourcefulness"
+    ],
+    "title": "Use learning tools",
+    "detail": "Use videos, practice apps or online notes for one difficult topic each week."
+   },
+   {
+    "id": "iq5",
+    "quotient": "IQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "motivation"
+    ],
+    "title": "Link subjects to your goals",
+    "detail": "Write your future goals and connect each subject to at least one of them. Revisit this monthly."
+   },
+   {
+    "id": "iq6",
+    "quotient": "IQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "academic_achievement"
+    ],
+    "title": "Target your two hardest subjects",
+    "detail": "Review recent mistakes in your two hardest subjects, ask a teacher or friend for help, and retest yourself after two weeks."
+   },
+   {
+    "id": "iq7",
+    "quotient": "IQ",
+    "levels": [
+     "L",
+     "Avg"
+    ],
+    "components": [
+     "study_effort",
+     "self_regulation"
+    ],
+    "title": "Practise active recall",
+    "detail": "Close the book and write what you remember, then check. This works better than rereading."
+   }
+  ]
+ },
+ "maintain": [
+  {
+   "id": "m1",
+   "title": "Keep your balance",
+   "detail": "Protect time for rest, hobbies and friends so strong performance stays sustainable."
+  },
+  {
+   "id": "m2",
+   "title": "Support others",
+   "detail": "Offer to mentor or study with a classmate. Explaining ideas strengthens your own understanding."
+  },
+  {
+   "id": "m3",
+   "title": "Set a stretch goal",
+   "detail": "Choose one new challenge this term, such as a competition, project or leadership role."
+  },
+  {
+   "id": "m4",
+   "title": "Reflect regularly",
+   "detail": "Once a month, review what is working and what you would like to improve."
+  }
+ ],
+ "support_note": "If you often feel overwhelmed, please talk to a counsellor, a teacher or a trusted adult. You do not have to handle things alone.",
+ "disclaimer": "This tool is a screening and guidance aid for learning and wellbeing. It is not a clinical or diagnostic test, and its results describe current patterns, not fixed traits."
+}
+

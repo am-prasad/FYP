@@ -1,0 +1,164 @@
+{
+ "version": "1.0",
+ "z_low": -0.5,
+ "z_high": 0.5,
+ "clip": 2.0,
+ "label_margin": 0.25,
+ "profiles": [
+  {
+   "id": 1,
+   "name": "All-Round Thriver",
+   "subtitle": "Flourishing / Holistic High",
+   "levels": {
+    "IQ": "H",
+    "EQ": "H",
+    "SQ": "H",
+    "AQ": "H"
+   },
+   "prototype": {
+    "IQ": 1,
+    "EQ": 1,
+    "SQ": 1,
+    "AQ": 1
+   },
+   "description": "Strong across all four quotients.",
+   "strengths": "Balanced capability in thinking, emotions, relationships and resilience.",
+   "watch_outs": "Keep a healthy balance to avoid burnout, and consider supporting peers.",
+   "next_target": null,
+   "color": "#1f9d7a"
+  },
+  {
+   "id": 2,
+   "name": "Fragile High-Achiever",
+   "subtitle": "Burnout-Prone Perfectionist",
+   "levels": {
+    "IQ": "H",
+    "EQ": "L",
+    "SQ": "Avg",
+    "AQ": "L"
+   },
+   "prototype": {
+    "IQ": 1,
+    "EQ": -1,
+    "SQ": 0,
+    "AQ": -1
+   },
+   "description": "High cognitive ability, but vulnerable under stress.",
+   "strengths": "Strong thinking and study ability.",
+   "watch_outs": "Stress, setbacks and high self-expectations can be hard to handle.",
+   "next_target": 1,
+   "color": "#e07a1f"
+  },
+  {
+   "id": 3,
+   "name": "Lone-Wolf Grinder",
+   "subtitle": "Technical Isolator",
+   "levels": {
+    "IQ": "H",
+    "EQ": "Avg",
+    "SQ": "L",
+    "AQ": "H"
+   },
+   "prototype": {
+    "IQ": 1,
+    "EQ": 0,
+    "SQ": -1,
+    "AQ": 1
+   },
+   "description": "Strong cognition and resilience, with limited social connection.",
+   "strengths": "Strong thinking ability and the persistence to push through difficulty.",
+   "watch_outs": "Working mostly alone can limit support and teamwork opportunities.",
+   "next_target": 1,
+   "color": "#2f6db5"
+  },
+  {
+   "id": 4,
+   "name": "Gritty Striver",
+   "subtitle": "Resilient Overachiever",
+   "levels": {
+    "IQ": "Avg",
+    "EQ": "Avg/H",
+    "SQ": "Avg",
+    "AQ": "H"
+   },
+   "prototype": {
+    "IQ": 0,
+    "EQ": 0.5,
+    "SQ": 0,
+    "AQ": 1
+   },
+   "description": "Persistence and resilience help overcome challenges.",
+   "strengths": "Resilience and determination.",
+   "watch_outs": "Study strategies and other quotients could be strengthened to match their effort.",
+   "next_target": 1,
+   "color": "#7a5bc0"
+  },
+  {
+   "id": 5,
+   "name": "Social Connector",
+   "subtitle": "Underachieving Extrovert",
+   "levels": {
+    "IQ": "Avg/L",
+    "EQ": "H",
+    "SQ": "H",
+    "AQ": "L"
+   },
+   "prototype": {
+    "IQ": -0.5,
+    "EQ": 1,
+    "SQ": 1,
+    "AQ": -1
+   },
+   "description": "Socially capable, but struggles with adversity.",
+   "strengths": "Emotional awareness and strong relationships.",
+   "watch_outs": "Setbacks and study routines may be harder to manage.",
+   "next_target": 1,
+   "color": "#c9487a"
+  },
+  {
+   "id": 6,
+   "name": "Balanced Moderate",
+   "subtitle": "Normative Majority",
+   "levels": {
+    "IQ": "Avg",
+    "EQ": "Avg",
+    "SQ": "Avg",
+    "AQ": "Avg"
+   },
+   "prototype": {
+    "IQ": 0,
+    "EQ": 0,
+    "SQ": 0,
+    "AQ": 0
+   },
+   "description": "Moderate, balanced profile across quotients.",
+   "strengths": "A steady base with room to grow in every area.",
+   "watch_outs": "No quotient stands out yet; focusing on one or two can lift the whole profile.",
+   "next_target": 1,
+   "color": "#6b7585"
+  },
+  {
+   "id": 7,
+   "name": "Multi-Quotient At-Risk",
+   "subtitle": "Vulnerable / Disengaged",
+   "levels": {
+    "IQ": "L",
+    "EQ": "L",
+    "SQ": "L",
+    "AQ": "L"
+   },
+   "prototype": {
+    "IQ": -1,
+    "EQ": -1,
+    "SQ": -1,
+    "AQ": -1
+   },
+   "description": "Low across all quotients; support may be needed.",
+   "strengths": "Every area has room to grow, and small steps can make a visible difference.",
+   "watch_outs": "Extra support from teachers, family or a counsellor can help.",
+   "next_target": 6,
+   "color": "#c94f4f"
+  }
+ ]
+}
+
